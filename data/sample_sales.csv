@@ -1,0 +1,9 @@
+date,region,product,units_sold,unit_price
+2026-10-01,APAC,Cloud Widget,12,49.50
+2026-10-01,EMEA,AI Starter Pack,5,199.00
+2026-10-02,APAC,Data Connector,8,120.00
+2026-10-02,AMER,Cloud Widget,15,49.50
+2026-10-03,EMEA,Cloud Widget,,49.50
+2026-10-03,APAC,AI Starter Pack,3,199.00
+2026-10-04,AMER,Data Connector,10,120.00
+2026-10-04,EMEA,Data Connector,4,120.00
