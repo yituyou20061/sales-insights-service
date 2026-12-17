@@ -1,7 +1,6 @@
 # Sprint 1 Board (Agile Practice Backlog)
 
 In a real Accenture Data & AI project, work is tracked as **User Stories** with **Acceptance Criteria**. Work through these tickets one by one in order.
-Hello! I changed something
 ---
 
 ## TICKET-1: Local Dev Environment & Baseline Verification (Status: Done)
@@ -18,8 +17,8 @@ Hello! I changed something
 ---
 
 ## TICKET-2: Add `revenue_by_region` Feature via Git Feature Branch (Status: Done)
-)
-akeholder,  
+
+As a business stakeholder,  
 **I want** `/summary` to include revenue broken down by region (`APAC`, `EMEA`, `AMER`),  
 **So that** I can compare regional performance without manual Excel pivot tables.
 **Acceptance Criteria:**
@@ -36,22 +35,22 @@ akeholder,
 **I want** to package the Python API into a Docker container and test it locally,  
 **So that** it behaves identically on my laptop and in Google Cloud.
 
-**Acceptance Criteria:**git 
+**Acceptance Criteria:**
 - [ ] Docker Desktop installed and running.
 - [ ] `docker build -t sales-insights-service:v1 .` succeeds.
 - [ ] `docker run -p 8080:8080 sales-insights-service:v1` serves `/health` and `/summary` at `http://localhost:8080/summary`.
 
 ---
 
-## TICKET-4: Push to GitHub & Trigger CI Pipeline (Status: To Do)
+## TICKET-4: Push to GitHub & Trigger CI Pipeline (Status: Done)
 **As a** tech lead,  
 **I want** automated linting, tests, and Docker build checks to run on every Pull Request,  
 **So that** broken code cannot be merged into `main`.
 
 **Acceptance Criteria:**
-- [ ] Project pushed to a GitHub repository (`main` + `feat/revenue-by-region`).
-- [ ] Open a Pull Request from `feat/revenue-by-region` -> `main`.
-- [ ] Confirm `.github/workflows/ci.yml` passes both `Lint & Unit Tests` and `Verify Docker Image Builds`.
+- [x] Project pushed to a GitHub repository (`main` + `feat/revenue-by-region`).
+- [x] Open a Pull Request from `feat/revenue-by-region` -> `main`.
+- [x] Confirm `.github/workflows/ci.yml` passes both `Lint & Unit Tests` and `Verify Docker Image Builds`.
 
 ---
 
