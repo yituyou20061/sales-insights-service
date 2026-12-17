@@ -26,6 +26,7 @@ def test_summarize_sales_valid_and_dirty_rows(tmp_path: Path) -> None:
     assert result["total_units"] == 5
     assert result["total_revenue"] == 80.0
     assert result["top_product"] == "Widget B"
+    assert result["revenue_by_region"] == {"APAC": 20.0, "EMEA": 60.0}
 
 
 def test_health_endpoint() -> None:
