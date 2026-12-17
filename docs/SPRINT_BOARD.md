@@ -1,7 +1,7 @@
 # Sprint 1 Board (Agile Practice Backlog)
 
 In a real Accenture Data & AI project, work is tracked as **User Stories** with **Acceptance Criteria**. Work through these tickets one by one in order.
-
+Hello! I changed something
 ---
 
 ## TICKET-1: Local Dev Environment & Baseline Verification (Status: Done)
@@ -17,8 +17,9 @@ In a real Accenture Data & AI project, work is tracked as **User Stories** with 
 
 ---
 
-## TICKET-2: Add `revenue_by_region` Feature via Git Feature Branch (Status: To Do)
-**As a** business stakeholder,  
+## TICKET-2: Add `revenue_by_region` Feature via Git Feature Branch (Status: Done)
+)
+akeholder,  
 **I want** `/summary` to include revenue broken down by region (`APAC`, `EMEA`, `AMER`),  
 **So that** I can compare regional performance without manual Excel pivot tables.
 **Acceptance Criteria:**
@@ -35,7 +36,7 @@ In a real Accenture Data & AI project, work is tracked as **User Stories** with 
 **I want** to package the Python API into a Docker container and test it locally,  
 **So that** it behaves identically on my laptop and in Google Cloud.
 
-**Acceptance Criteria:**
+**Acceptance Criteria:**git 
 - [ ] Docker Desktop installed and running.
 - [ ] `docker build -t sales-insights-service:v1 .` succeeds.
 - [ ] `docker run -p 8080:8080 sales-insights-service:v1` serves `/health` and `/summary` at `http://localhost:8080/summary`.
