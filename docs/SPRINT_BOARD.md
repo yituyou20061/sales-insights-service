@@ -21,13 +21,12 @@ In a real Accenture Data & AI project, work is tracked as **User Stories** with 
 **As a** business stakeholder,  
 **I want** `/summary` to include revenue broken down by region (`APAC`, `EMEA`, `AMER`),  
 **So that** I can compare regional performance without manual Excel pivot tables.
-
 **Acceptance Criteria:**
 - [x] Create a new Git branch: `git checkout -b feat/revenue-by-region`.
-- [ ] Update `summarize_sales()` in `src/analyzer.py` to return `"revenue_by_region": {...}` (rounded to 2 decimal places).
-- [ ] Add a test assertion in `tests/test_analyzer.py` verifying `revenue_by_region`.
-- [ ] `ruff check .` and `pytest -v` pass with zero errors.
-- [ ] Commit changes cleanly on the feature branch.
+- [x] Update `summarize_sales()` in `src/analyzer.py` to return `"revenue_by_region": {...}` (rounded to 2 decimal places).
+- [x] Add a test assertion in `tests/test_analyzer.py` verifying `revenue_by_region`.
+- [x] `ruff check .` and `pytest -v` pass with zero errors.
+- [x] Commit changes cleanly on the feature branch.
 
 ---
 
